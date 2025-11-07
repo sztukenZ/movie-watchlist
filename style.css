@@ -136,7 +136,7 @@ main i{
   align-items: center;
 }
 
-.movie-info i {
+.movie-info i, .normal i {
   font-size: 0.70em;
   border-radius: 50%;
   background-color: #111827;
@@ -149,4 +149,25 @@ main i{
 .movie-summary {
   color: #D1D5DB;
   font-weight: normal;
+}
+
+/* Watchlist */
+
+.normal {
+  text-decoration: none;
+  color: #363636;
+  font-size: 0.875rem;
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+}
+
+/* Icons */
+.watchlist-btn, .remove-watchlist-btn {
+  background-color: white;
+  border: none;
+  padding: 0.5em 1em;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
 }
